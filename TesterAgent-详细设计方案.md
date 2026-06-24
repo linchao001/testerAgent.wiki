@@ -78,20 +78,20 @@ TesterAgent 采用**多智能体协作架构**，各智能体各司其职，通�
 
 
 #### 4.1.1 知识库架构图
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/720ea996-57c8-4b25-a581-830720a423e7" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/720ea996-57c8-4b25-a581-830720a423e7" />
 
 #### 4.1.2 知识库目录结构
 知识库的内容结构应该是高度可索引可关联的，能支撑人类与agent精准找到完整的目标知识，为此牺牲性能也值得。
 知识库设计理念可参考LLM Wiki。
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/ad5cf84d-9d0b-40dd-a3a3-1111ee16d1fb" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/ad5cf84d-9d0b-40dd-a3a3-1111ee16d1fb" />
 
 #### 4.1.3 知识库核心流程
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/24cafbe3-c736-4d7d-be92-7a357827ad9c" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/24cafbe3-c736-4d7d-be92-7a357827ad9c" />
 
 
 ### 4.2 上下文管理机制
 测试方案生成是一个长程任务，上下文管理机制的目标是大模型每次输出内容所需要依赖的知识，都准确完整的在上下文中。
 核心策略：在上下文视角，将长程任务拆分成多个子任务，再结合通用的工程约束手段（压缩整合、持久化后按需召回、子代理架构），确保每次调用LLM的上下文质量
-<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/2660b6fd-a05d-40fa-b682-c57f23443c5a" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/2660b6fd-a05d-40fa-b682-c57f23443c5a" />
 
 
