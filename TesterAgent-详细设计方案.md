@@ -42,7 +42,7 @@ TesterAgent 旨在突破这一瓶颈，通过构建**测试领域专属的记忆
 
 ### 3.1 架构图
 
-![TesterAgent 架构图](https://github.com/user-attachments/assets/d2106130-1784-4b08-92e2-310324cc1083)
+<img width="1400" height="900" alt="image" src="https://github.com/user-attachments/assets/dbc4a4bb-db89-466c-9078-45f1a97c4725" />
 
 > *注：后续可根据详细设计迭代更新此架构图。*
 
